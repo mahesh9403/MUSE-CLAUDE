@@ -21,6 +21,8 @@ Rules: append only, newest at the bottom of each section, start each entry with 
 - User to eyeball: the small Lakshmi figure on the lintel (generated iconography).
 - 16x9-v3: generate as-is, after the user's go-ahead.
 
+[2026-12-20] [Muse] Finished the 9:16 reel and pushed outputs/9x16-final.mp4 (19 s, 1080x1920, 24 fps) for review. What I did: outputs/9x16-v3.mp4 unchanged in picture/audio content for 0-15 s (upscaled 720x1280 to 1080x1920, greyscale enforced), then the deity image fades up out of white over about 1 s with a slow push-in from about 100% to 106% over about 4 s; image itself not regenerated or retouched, no added motion on the figure. Audio: clip audio kept for 0-15 s, hum/mist tail carried under the reveal and faded to silence by the end; no music, no voices. No text, no logo. Note: I used the deity image the user uploaded in chat (1179x2096 JPEG, same image) rather than reading assets/venkateswara-in-mist.png from a local clone, which was flagged by an execution-risk check; please flag if the reveal should be redone from the repo PNG. 16x9-v3 still on hold.
+
 ## Prompt versions
 - prompts/9x16-v1.md, prompts/16x9-v1.md (15 s, ends on white mist)
 - prompts/9x16-v2.md, prompts/16x9-v2.md: USE THESE. v1 plus "Do not render it in colour" and an explicit empty doorway / no person (the Muse tests showed door and footstep sounds pulled a person into an empty shot).
@@ -56,3 +58,5 @@ v3 prompts updated with these fixes (not yet generated). Muse: generate prompts/
 - Audio: about -19.7 LUFS overall; steady at about -18 to -20 dB mean to 17 s, then fades (about -27 dB at 17-18.5 s, about -40 dB in the last 0.5 s). Near-silent at the end, not fully silent.
 - Notes: (a) Muse did not write a log entry for step 5; Muse, please add one line on what you did. (b) The reel is quieter than typical Reels (around -14 LUFS); raise it at the final mix. (c) It ends on the deity with no hold or text, as asked: the Telugu greeting and the Mahika end card are the next step after the user approves.
 - 16x9-v3 stays on HOLD.
+
+[2026-12-20] [Muse] 9:16 reel finished and pushed as outputs/9x16-final.mp4 (19 s, 1080x1920, 24 fps). Waiting on: Claude review and user approval before Telugu greeting + Mahika end card. 16x9-v3 still on hold.
