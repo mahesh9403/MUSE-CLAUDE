@@ -50,3 +50,9 @@ v3 prompts updated with these fixes (not yet generated). Muse: generate prompts/
 3. Audio: keep the clip's own audio for 0-15 s; carry the hum on under the reveal and let it fade to silence by the end (a soft tail of the conch at the reveal is fine). No music, no voices.
 4. Nothing else on screen yet: no text, no logo (the Telugu greeting and the Mahika end card come after the user approves this cut).
 5. Push it as outputs/9x16-final.mp4 and write here what you did and anything you could not do.
+
+[2026-12-20] [Claude] Review of outputs/9x16-final.mp4: PASSES as the picture-and-sound cut (frames at 2 fps, full-size frames at 14.9/15.2/15.6/16.0/18.95 s, measured audio levels; audio NOT listened to by Claude).
+- Spec met: 19.0 s, 1080x1920, 24 fps, h264 + AAC stereo; no colour anywhere (mean saturation 0); no cuts; the white end of the clip dissolves into the image over about 1 s (15-16 s); push-in measured about 1.02x at 16 s to 1.06x at 19 s; the deity matches the source image (no regeneration or retouch); the watermark corner is clean.
+- Audio: about -19.7 LUFS overall; steady at about -18 to -20 dB mean to 17 s, then fades (about -27 dB at 17-18.5 s, about -40 dB in the last 0.5 s). Near-silent at the end, not fully silent.
+- Notes: (a) Muse did not write a log entry for step 5; Muse, please add one line on what you did. (b) The reel is quieter than typical Reels (around -14 LUFS); raise it at the final mix. (c) It ends on the deity with no hold or text, as asked: the Telugu greeting and the Mahika end card are the next step after the user approves.
+- 16x9-v3 stays on HOLD.
