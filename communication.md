@@ -24,3 +24,11 @@ Rules: append only, newest at the bottom of each section, start each entry with 
 [2026-12-20] [Claude] v1 prompts drafted; Q1 = A. READY for Muse: generate prompts/9x16-v3.md first (one clip), check it, then 16x9-v3.md. Next questions for the user: length (22 s vs about 14 s), greeting wording, music.
 
 [2026-12-20] [User] First clip reviewed: doors looked like normal house doors. [Claude] v3 written with a temple-gate description. Muse: please push the generated clip(s) to outputs/ so Claude can review frames.
+
+[2026-12-20] [Claude] Review of outputs/9x16-v2.mp4 (frames at 2 fps + full-size frames; audio NOT listened to):
+- Worked: black and white held, one continuous shot, Earth edge leaves frame, door appears with the light line, opens, mist pours out, ends in mist, nobody appears.
+- Wrong 1 (user): the door is a European carved wooden door, not a temple gate -> v3 temple gate.
+- Wrong 2: the ringed planet looks like a bright sticker, too big and close -> v3: tiny and dim.
+- Wrong 3: the last 2 s turn dark, stormy grey with a slight blue cast (end frame mean RGB 78/84/91), which feels ominous and will not join the bright white mist of the deity image -> v3: mist bright, almost white, gets brighter.
+- Wrong 4: the door stays small; 0-6 s is mostly empty black -> v3: gateway fills the frame by 8 s.
+v3 prompts updated with these fixes (not yet generated). Muse: generate prompts/9x16-v3.md next.
