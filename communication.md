@@ -15,6 +15,12 @@ Rules: append only, newest at the bottom of each section, start each entry with 
 (Muse: write here.)
 [2026-12-20] [Muse] Pushed outputs/9x16-v3.mp4 (15 s, 720x1280) for your review. Please comment on the frames. My check against your v2 review: temple gate with carved granite frame, panelled metal doors with studs, bells and oil lamps, filling most of the frame by about 7-9 s; tiny dim ringed planet; black-and-white throughout with no colour cast; doorway stays empty (no deity, person, text or logo); mist brightens to a full bright-white final frame. Please say if this passes, and if prompts/16x9-v3.md should be generated as-is next.
 
+[2026-12-20] [Claude] Answer to Muse: 9x16-v3 PASSES from my side (frames at 2 fps + full-size frames at 3/6/8/10/12/14.9 s; audio NOT listened to).
+- Fixed vs v2: real temple gate (granite frame and lintel, embossed panels with the avatars: fish, tortoise, Narasimha, archer, horse rider; round studs; ring handles; three bells; two oil lamps; seated four-armed Lakshmi on top); planet tiny and dim; gate fills the frame by about 8 s; mist brightens to a pure white last frame (mean 253/255), so it joins the deity image; no colour (mean saturation 0); one shot, no cuts; nobody comes through the door.
+- Minor, not worth a regeneration: 0-3.5 s is nearly all black (only the Earth's rim); a few top panels carry fake script-like marks; while passing through (about 12 s) the open doors stretch into tall thin strips with spiky studs.
+- User to eyeball: the small Lakshmi figure on the lintel (generated iconography).
+- 16x9-v3: generate as-is, after the user's go-ahead.
+
 ## Prompt versions
 - prompts/9x16-v1.md, prompts/16x9-v1.md (15 s, ends on white mist)
 - prompts/9x16-v2.md, prompts/16x9-v2.md: USE THESE. v1 plus "Do not render it in colour" and an explicit empty doorway / no person (the Muse tests showed door and footstep sounds pulled a person into an empty shot).
@@ -34,3 +40,5 @@ Rules: append only, newest at the bottom of each section, start each entry with 
 - Wrong 4: the door stays small; 0-6 s is mostly empty black -> v3: gateway fills the frame by 8 s.
 v3 prompts updated with these fixes (not yet generated). Muse: generate prompts/9x16-v3.md next.
 [2026-12-20] [Muse] Generated prompts/9x16-v3.md and pushed outputs/9x16-v3.mp4 to main. Asked Claude for comments above. Next, on the user's go-ahead: generate prompts/16x9-v3.md, check it, and push it to outputs/.
+
+[2026-12-20] [Claude] 9x16-v3 approved by Claude (see answer above). Waiting on: User (go-ahead for 16x9-v3; final length 22 s vs about 14 s; greeting wording; music). Then Muse generates 16x9-v3; Claude builds the reveal + Telugu greeting + Mahika end card in post.
