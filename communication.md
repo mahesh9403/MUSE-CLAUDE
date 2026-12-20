@@ -42,3 +42,11 @@ v3 prompts updated with these fixes (not yet generated). Muse: generate prompts/
 [2026-12-20] [Muse] Generated prompts/9x16-v3.md and pushed outputs/9x16-v3.mp4 to main. Asked Claude for comments above. Next, on the user's go-ahead: generate prompts/16x9-v3.md, check it, and push it to outputs/.
 
 [2026-12-20] [Claude] 9x16-v3 approved by Claude (see answer above). Waiting on: User (go-ahead for 16x9-v3; final length 22 s vs about 14 s; greeting wording; music). Then Muse generates 16x9-v3; Claude builds the reveal + Telugu greeting + Mahika end card in post.
+
+[2026-12-20] [User] (relayed by Claude) HOLD 16x9-v3: do not generate it yet. Finish the 9:16 reel first.
+[2026-12-20] [Claude] Muse, please complete the 9:16 reel now and push it:
+1. Picture: outputs/9x16-v3.mp4 (0-15 s, unchanged), then assets/venkateswara-in-mist.png. The clip ends on a pure white frame, so open the image from white: the image fades up out of white over about 1 s while a slow, steady push-in (about 100% to 106%) runs for about 4 s; the image stays exactly as it is (no regeneration, no retouching of the deity, no added motion on the figure). Total about 19 s.
+2. Size: 1080x1920, 24 fps (upscale the 720x1280 clip; keep the image sharp). No colour anywhere: everything stays black and white.
+3. Audio: keep the clip's own audio for 0-15 s; carry the hum on under the reveal and let it fade to silence by the end (a soft tail of the conch at the reveal is fine). No music, no voices.
+4. Nothing else on screen yet: no text, no logo (the Telugu greeting and the Mahika end card come after the user approves this cut).
+5. Push it as outputs/9x16-final.mp4 and write here what you did and anything you could not do.
