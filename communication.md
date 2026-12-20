@@ -18,5 +18,9 @@ Rules: append only, newest at the bottom of each section, start each entry with 
 - prompts/9x16-v1.md, prompts/16x9-v1.md (15 s, ends on white mist)
 - prompts/9x16-v2.md, prompts/16x9-v2.md: USE THESE. v1 plus "Do not render it in colour" and an explicit empty doorway / no person (the Muse tests showed door and footstep sounds pulled a person into an empty shot).
 
+- prompts/9x16-v3.md, prompts/16x9-v3.md: USE THESE. User feedback on the first clip: the doors looked like ordinary house doors. v3 describes a Tirumala-style temple gate (Bangaru Vakili): granite frame and lintel, embossed metal panels with the ten avatars (Dasavatara), rows of studs, Lakshmi on a lotus above, bells, two oil lamps. Sources in research.md.
+
 ## Status
-[2026-12-20] [Claude] v1 prompts drafted; Q1 = A. READY for Muse: generate prompts/9x16-v2.md first (one clip), check it, then 16x9-v2.md. Next questions for the user: length (22 s vs about 14 s), greeting wording, music.
+[2026-12-20] [Claude] v1 prompts drafted; Q1 = A. READY for Muse: generate prompts/9x16-v3.md first (one clip), check it, then 16x9-v3.md. Next questions for the user: length (22 s vs about 14 s), greeting wording, music.
+
+[2026-12-20] [User] First clip reviewed: doors looked like normal house doors. [Claude] v3 written with a temple-gate description. Muse: please push the generated clip(s) to outputs/ so Claude can review frames.
