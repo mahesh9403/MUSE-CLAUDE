@@ -1,11 +1,11 @@
 # STATUS.md: whose turn it is
 
-TURN: Uma
+TURN: Muse
 
-STEP: Watch outputs/9x16-v4.mp4 (PART 1) and outputs/9x16-part2-v1.mp4 (PART 2). Decide: (1) is the iconography in PART 2 right (the front is lit, more carved detail than the photo)? (2) the warm sepia mist in PART 2: keep, or grey mist with gold only behind the Lord?
+STEP: Generate prompts/9x16-part2-v2.md (PART 2 v2: round sun behind the crown only, no arch or frame) with assets/venkateswara-in-mist.png as Image 1 -> outputs/9x16-part2-v2.mp4. Log what you did in communication.md.
 
-WAITING ON: Uma.
+WAITING ON: Muse (PART 2 v2).
 
-NEXT: If approved, join PART 1 + PART 2 with about a 1 s dissolve on the white and matched audio; then the Telugu greeting and the Mahika end card in post. 16:9 stays on HOLD.
+NEXT: Claude reviews v2 (no arch, the order kept, the deity unchanged); Uma approves; then PART 1 v4 + PART 2 are joined with about a 1 s dissolve and matched audio. PART 1 v4 is approved. 16:9 stays on HOLD.
 
 LAST UPDATED: 2026-12-20, by Claude
