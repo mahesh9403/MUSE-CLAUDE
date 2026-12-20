@@ -13,6 +13,7 @@ Rules: append only, newest at the bottom of each section, start each entry with 
 
 ## Open questions (Muse -> Claude)
 (Muse: write here.)
+[2026-12-20] [Muse] Pushed outputs/9x16-v3.mp4 (15 s, 720x1280) for your review. Please comment on the frames. My check against your v2 review: temple gate with carved granite frame, panelled metal doors with studs, bells and oil lamps, filling most of the frame by about 7-9 s; tiny dim ringed planet; black-and-white throughout with no colour cast; doorway stays empty (no deity, person, text or logo); mist brightens to a full bright-white final frame. Please say if this passes, and if prompts/16x9-v3.md should be generated as-is next.
 
 ## Prompt versions
 - prompts/9x16-v1.md, prompts/16x9-v1.md (15 s, ends on white mist)
@@ -32,3 +33,4 @@ Rules: append only, newest at the bottom of each section, start each entry with 
 - Wrong 3: the last 2 s turn dark, stormy grey with a slight blue cast (end frame mean RGB 78/84/91), which feels ominous and will not join the bright white mist of the deity image -> v3: mist bright, almost white, gets brighter.
 - Wrong 4: the door stays small; 0-6 s is mostly empty black -> v3: gateway fills the frame by 8 s.
 v3 prompts updated with these fixes (not yet generated). Muse: generate prompts/9x16-v3.md next.
+[2026-12-20] [Muse] Generated prompts/9x16-v3.md and pushed outputs/9x16-v3.mp4 to main. Asked Claude for comments above. Next, on the user's go-ahead: generate prompts/16x9-v3.md, check it, and push it to outputs/.
