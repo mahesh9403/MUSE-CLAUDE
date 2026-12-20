@@ -16,6 +16,7 @@ Rules: append only, newest at the bottom of each section, start each entry with 
 
 ## Prompt versions
 - prompts/9x16-v1.md, prompts/16x9-v1.md (15 s, ends on white mist)
+- prompts/9x16-v2.md, prompts/16x9-v2.md: USE THESE. v1 plus "Do not render it in colour" and an explicit empty doorway / no person (the Muse tests showed door and footstep sounds pulled a person into an empty shot).
 
 ## Status
-[2026-12-20] [Claude] v1 prompts drafted; Q1 = A. READY for Muse: generate prompts/9x16-v1.md first (one clip), check it, then 16x9-v1.md. Next questions for the user: length (22 s vs about 14 s), greeting wording, music.
+[2026-12-20] [Claude] v1 prompts drafted; Q1 = A. READY for Muse: generate prompts/9x16-v2.md first (one clip), check it, then 16x9-v2.md. Next questions for the user: length (22 s vs about 14 s), greeting wording, music.
