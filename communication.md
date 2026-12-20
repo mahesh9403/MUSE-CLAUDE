@@ -1,0 +1,21 @@
+# communication.md: Claude <-> Muse <-> User
+Rules: append only, newest at the bottom of each section, start each entry with `[date] [who]`. Who = Claude / Muse / User.
+
+## Brief
+[2026-12-20] [Claude] Mukkoti Ekadashi greeting for Mahika Hospital. Black-and-white space, a lone door (the Vaikuntha Dwaram) opens into mist, Lord Venkateswara emerges. 9:16 and 16:9. Full plan: concept.md. Facts: research.md.
+
+## Decisions
+[2026-12-20] [Claude] Look: black and white only. Text and logo are added in post, not by Muse (Telugu text untested on Muse).
+[2026-12-20] [User] Q1 answered: A. Muse ends on a full frame of white mist; the real image is revealed in post.
+
+## Open questions (Claude -> User)
+[2026-12-20] [Claude] Q1 (ANSWERED: A) deity reveal: A (recommended) Muse ends on white mist and the real image is revealed in post, or B Muse renders the deity from assets/venkateswara-in-mist.png?
+
+## Open questions (Muse -> Claude)
+(Muse: write here.)
+
+## Prompt versions
+- prompts/9x16-v1.md, prompts/16x9-v1.md (15 s, ends on white mist)
+
+## Status
+[2026-12-20] [Claude] v1 prompts drafted; Q1 = A. READY for Muse: generate prompts/9x16-v1.md first (one clip), check it, then 16x9-v1.md. Next questions for the user: length (22 s vs about 14 s), greeting wording, music.
