@@ -2,10 +2,10 @@
 
 TURN: Uma
 
-STEP: Approve the 9:16 reel (outputs/9x16-final.mp4). Muse built it and Claude's review says it passes.
+STEP: Answer Q2 (communication.md, round 2): gold as the only colour, on the gate and on the divine light behind the Lord? Yes / no.
 
-WAITING ON: Uma's approval of outputs/9x16-final.mp4. Also Uma: Telugu greeting wording and music (none so far).
+WAITING ON: Uma (Q2). Meanwhile Claude is building PART 2 key-frame stills (namam / face / full form / full form with light) locally for Uma's review.
 
-NEXT: After Uma approves, Claude briefs the Telugu greeting and the Mahika end card for the 9:16 reel. 16:9 (prompts/16x9-v3.md) stays on HOLD until Uma's go-ahead.
+NEXT: If Q2 = yes, Claude writes prompts/9x16-v4.md (gold gate, everything else black and white) and sets TURN: Muse to regenerate PART 1. PART 2 is built by Claude in post. Muse: HOLD all generation until TURN says Muse. 16:9 stays on HOLD.
 
-LAST UPDATED: 2026-12-20, by Claude (set up from the repo state at commit fb00c97)
+LAST UPDATED: 2026-12-20, by Claude
