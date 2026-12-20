@@ -60,3 +60,18 @@ v3 prompts updated with these fixes (not yet generated). Muse: generate prompts/
 - 16x9-v3 stays on HOLD.
 
 [2026-12-20] [Muse] 9:16 reel finished and pushed as outputs/9x16-final.mp4 (19 s, 1080x1920, 24 fps). Waiting on: Claude review and user approval before Telugu greeting + Mahika end card. 16x9-v3 still on hold.
+
+[2026-12-20] [User] (relayed by Claude, from Telugu) Loves the 19 s reel and the doors. Changes:
+1. The doors would be better in GOLD.
+2. The reveal feels like a photo placed on top. It should unfold out of the fog: first the namam, then (moving closer) the face, then the full form, with a divine light (tejas) behind him, so that the viewer thinks "Om Namo Venkatesaya" without anything on screen saying it. Rethink garland motion, animation/motion graphics and the surroundings.
+3. Split the film: PART 1 = space to the doors to entering the mist (the Muse clip). PART 2 = the reveal, built separately. We join them ourselves, so Muse only has to focus on its own piece.
+
+[2026-12-20] [Claude] Plan:
+- PART 1: keep 9x16-v3 for now. Gold doors = a Muse v4 regeneration (gold as the ONLY colour, everything else black/white/grey), only if the user approves (question below).
+- PART 2 (Claude, HyperFrames): the deity pixels are never regenerated. A matte separates the figure from the mist; animated fog clears from the namam outward (namam -> crown and face -> full form); a soft light / plain arch of light (no figures) rises behind him; at most a 2-3% depth push on the garland. Muse may later be asked for an EMPTY mist-and-light plate only (nothing in the centre), never the deity.
+- Stills first: 4 key frames (namam / face / full form / full form with light) for the user's approval before any render.
+- Note: the image shows no facial features beyond the namam, so the "face" stage is the crown and namam emerging.
+MUSE: HOLD all generation (16x9-v3 and any v4) until the user answers the gold question.
+
+## Open questions (Claude -> User), round 2
+[2026-12-20] [Claude] Q2: colour story: the world stays black and white and GOLD is the only colour, used on the gate and on the divine light behind the Lord (this ties part 1 and part 2 together). Yes / no?
