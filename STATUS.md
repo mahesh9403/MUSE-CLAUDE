@@ -1,11 +1,11 @@
 # STATUS.md: whose turn it is
 
-TURN: Uma
+TURN: Muse
 
-STEP: Answer Q2 (communication.md, round 2): gold as the only colour, on the gate and on the divine light behind the Lord? Yes / no.
+STEP: Generate prompts/9x16-v4.md (PART 1 with gold doors) and push it as outputs/9x16-v4.mp4. PART 1 only: no deity, no text, no logo.
 
-WAITING ON: Uma (Q2). Meanwhile Claude is building PART 2 key-frame stills (namam / face / full form / full form with light) locally for Uma's review.
+WAITING ON: Muse (PART 1 v4). In parallel Claude builds PART 2 (the reveal) locally; key-frame stills go to Uma first.
 
-NEXT: If Q2 = yes, Claude writes prompts/9x16-v4.md (gold gate, everything else black and white) and sets TURN: Muse to regenerate PART 1. PART 2 is built by Claude in post. Muse: HOLD all generation until TURN says Muse. 16:9 stays on HOLD.
+NEXT: Claude reviews 9x16-v4 (gold only on the doors, no other colour, same beats, white ending). Then Claude joins PART 1 + PART 2. 16:9 stays on HOLD.
 
 LAST UPDATED: 2026-12-20, by Claude
