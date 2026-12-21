@@ -2,10 +2,10 @@
 
 TURN: Uma
 
-STEP: Generate the A1 still from `christmas/prompts/a1-santa-still-v1.md` (an image, not a video). Pick the best one and push it as `christmas/assets/santa-sleigh-side-v1.png`.
+STEP: Generate A1 (`christmas/prompts/a1-santa-asset-v1.md`) and A2 (`christmas/prompts/a2-background-v1.md`), both as edits of `assets/santa-scene-v0.png`. Push them as `christmas/assets/santa-asset-v1.png` and `christmas/assets/background-v1.png`.
 
 WAITING ON: Uma (image generation).
 
-NEXT: Claude reviews A1, then writes the Muse prompts for shot 1 (moon crossing) and shot 2 (the drive, A1 as Image 1).
+NEXT: Claude checks both, cuts A1 out, makes the silhouette and the shot 2 first frame, then writes the Muse prompts.
 
 LAST UPDATED: 2026-12-21, by Claude

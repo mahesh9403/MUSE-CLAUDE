@@ -1,4 +1,4 @@
-# A1: Santa sleigh side-view still (image, v1)
+# A1 v1 full-scene still: SUPERSEDED by a1-santa-asset-v1.md + a2-background-v1.md (Uma: character first, then background)
 
 **What it's for:** the first frame of shot 2 and Image 1 in both Muse prompts, so Santa, the sleigh and the reindeer look the same everywhere.
 **Generate:**

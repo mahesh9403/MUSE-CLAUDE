@@ -18,3 +18,18 @@ Rules:
 - No text or logo from Muse. "Merry Christmas" and the Mahika end card are added in post.
 
 First step: the A1 still, so Santa looks the same in both shots. Prompt: `prompts/a1-santa-still-v1.md`.
+
+[2026-12-21] [Claude]
+Uma generated a full scene (`assets/santa-scene-v0.png`, from the A1 prompt) and wants the Santa asset first, then the background.
+
+Review of v0, used as the design lock:
+- The storybook style is good, and the moon, church star and lanterns are right.
+- Two clean reindeer, with the top gift tipping off the pile.
+- It has an AI sparkle watermark at the bottom right, so it can't be used as a frame as-is.
+
+New order:
+1. **A1:** the Santa, sleigh and reindeer alone on white, edited from v0 (`prompts/a1-santa-asset-v1.md`).
+2. **A2:** the same scene with Santa removed (`prompts/a2-background-v1.md`).
+3. Claude cuts A1 out, makes the shot 1 silhouette from it, and places A1 on A2 for the shot 2 first frame.
+
+The full-scene prompt is marked superseded.
