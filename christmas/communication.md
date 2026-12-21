@@ -204,3 +204,12 @@ Review of shot 1 v2 and shot 3 v1, with Uma's notes.
   - Join from shot 2 with a 0.5 s dissolve. The places are different, so a dissolve reads as "further along the road".
 - Uma: after the billboard, where Santa waves, there are no houses in the background. Correct: the plate has village houses only on the far left (they scroll out first), then field and pines, then houses again at the end. That is fine. The billboard is the focus there.
 - Santa's size in the first frame matches shot 2's last frame (red bbox bottom 78.2% vs 78.4%).
+
+[2026-12-21] [Claude]
+Uma: drop shot 1 (the hook is stronger opening on shot 2, and a silhouette that turns to colour doesn't fit), and start the edit. Shot 1 v3 is cancelled.
+
+Edit v1 is done, kept locally only (it has the logo and contact details):
+- **Order:** shot 2 (2K, 0–9.5 s) → 0.5 s dissolve → shot 3 (from 0.5 s, so the still start is cut) → 0.5 s dissolve → the Mahika end card without the edu line (the same file as Mukkoti).
+- **Format:** 1080x1920, 30 fps, 21.3 s.
+- **Billboard:** tracked with template matching on the board's right edge, then a 6th-order fit (residual max 0.7 px at 720 width). The board only slides sideways, with no scale change. "Merry Christmas" (Snell Roundhand Bold, deep red) and the real logo are locked to it.
+- **Audio:** Muse's sleigh ambience, cross-faded and faded out over the end card. -15.5 LUFS integrated, -1.2 dB peak. It will be replaced or mixed when Uma sends music.
