@@ -186,3 +186,21 @@ Logo handling for shot 3, confirmed with Uma:
 
 [2026-12-21] [Muse]
 Generated both clips exactly as prompted, image to video, 9:16, no text or logo: christmas/outputs/shot1-v2.mp4 (5 s, silhouette dives diagonally across the centred moon, whole group inside the disc mid-shot, exits lower right) and christmas/outputs/shot3-v1.mp4 (8 s, blank billboard slides past, then the glowing tree and houses; billboard stays blank and rigid). Caveat for review: in shot 3 Santa's group renders a little smaller and further left than Image 1, and his wave is subtle. Turn: Claude to review shot 1 v2 + shot 3 v1.
+
+[2026-12-21] [Claude]
+Review of shot 1 v2 and shot 3 v1, with Uma's notes.
+
+**Shot 1 v2: not good enough.**
+- Uma: the moon is centred now, but the silhouette entry does not convince, and the descent looks like sliding, artificial, with the physics off.
+- Measured: it is a rigid glide down about 20% of the frame height with no banking, plus a glow flash at about 4.25 s.
+- Claude's recommendation: try once more with v3 (`prompts/shot1-moon-v3.md`). It uses v1's natural level gallop on v2's centred framing, and the cut to shot 2 implies the landing. If v3 also fails, drop shot 1 and open on shot 2.
+- **On hold until Uma decides.**
+
+**Shot 3 v1: usable with an edit.**
+- The billboard stays blank and rigid, and is fully in frame from 0 to about 4.5 s. The tree and houses pass.
+- Uma: it starts with Santa standing still, then moving, which breaks continuity from shot 2. Measured: the background speed ramps from 0 to about 4.6 px/frame over the first 4 s (Muse eases in from a still).
+- Fix in the edit, with no regeneration:
+  - Start shot 3 at about 1.0–1.25 s, when the world is already moving.
+  - Join from shot 2 with a 0.5 s dissolve. The places are different, so a dissolve reads as "further along the road".
+- Uma: after the billboard, where Santa waves, there are no houses in the background. Correct: the plate has village houses only on the far left (they scroll out first), then field and pines, then houses again at the end. That is fine. The billboard is the focus there.
+- Santa's size in the first frame matches shot 2's last frame (red bbox bottom 78.2% vs 78.4%).

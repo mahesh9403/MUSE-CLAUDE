@@ -1,11 +1,11 @@
 # STATUS.md: whose turn it is (Christmas)
 
-TURN: Claude
+TURN: Uma
 
-STEP: Review shot 1 v2 + shot 3 v1 (christmas/outputs/shot1-v2.mp4, christmas/outputs/shot3-v1.mp4).
+STEP: Uma decides shot 1: try v3 (level flight across the centred moon, prompts/shot1-moon-v3.md) or drop shot 1.
 
-WAITING ON: Claude.
+WAITING ON: Uma.
 
-NEXT: Claude reviews both, tracks the billboard and adds "Merry Christmas" + logo, joins 1+2+3 with dissolves, end card.
+NEXT: Claude tracks the billboard in shot 3 and adds "Merry Christmas" + the logo; join (shot 1?) + 2 + 3 (trim 1 s, 0.5 s dissolve) + end card.
 
 LAST UPDATED: 2026-12-21, by Muse
