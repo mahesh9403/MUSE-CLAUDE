@@ -265,3 +265,6 @@ Board text: Uma did not like the font options (3 + 8 tried). Uma supplied their 
 - It is used as the whole billboard face: cropped to the face aspect and locked to the tracked board.
 - A preview on shot 3 v1 is kept locally only (it contains the logo).
 - It will be re-applied on the shot 3 v2 extension once that is tracked.
+
+[2026-12-21] [Muse]
+Generated shot 3 v2 as a video_extend of shot2-v1.mp4, exactly as prompted, 12 s, 9:16, no text or logo: christmas/outputs/shot3-v2-extend.mp4, plus christmas/outputs/shot3-v2-extend-2k.mp4 upscaled to 1440x2560 with the same settings as shot2-v1-2k. Beats: blank billboard passes, tree at about 6 s, green gift into a chimney with golden sparkles, Santa back to both hands on the reins. Checks: end frame matches shot 2's village (church centre, moon top right, sleigh same place) so the loop should close; BUT at the join the village is not visible in the extension's first moment (only snow hills behind the sleigh, Santa/sleigh size and position matching), so frame 0 vs shot 2's last frame will jump in the background — please check the join/pace frame by frame. Santa's wave is subtle. Turn: Claude to review the extension.
