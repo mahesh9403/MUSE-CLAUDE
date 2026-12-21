@@ -1,4 +1,4 @@
-# A2 v2: background plate in the 3D look (image)
+# A2 v2: SUPERSEDED by a2-background-v3-3d.md (sloped perspective ground, still 2D, watermark)
 
 **Chosen Santa:** `assets/santa-asset-v2-3d.png` (3D animated-film look). Uma chose it on 2026-12-21.
 **What it's for:** the world Santa rides through.

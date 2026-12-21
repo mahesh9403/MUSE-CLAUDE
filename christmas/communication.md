@@ -49,3 +49,13 @@ Review:
 - Passes.
 
 The background must now match the 3D look, so I wrote `prompts/a2-background-v2-3d.md` (Image 1 for style, v0 for layout, no Santa in it). The storybook A2 v1 is superseded.
+
+[2026-12-21] [Claude]
+A2 v2 result (kept locally, not pushed) is rejected for the tracking shot:
+1. The ground slopes into the distance and the fences are on an angle, while a side-tracking move needs level horizontal bands (Uma's catch).
+2. It is still the 2D painting, not the 3D look.
+3. The sparkle watermark is back.
+
+Wrote `prompts/a2-background-v3-3d.md`:
+- level side-on "stage set" bands (sky / village row / straight road / straight front fence);
+- the 3D Santa as the only reference, with v0 dropped because it pulled the result back to 2D and perspective.
