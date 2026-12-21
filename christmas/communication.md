@@ -295,3 +295,9 @@ Review of shot 3 v3 (extend), and edit v3 (local only: contains the logo).
 - Muse's bells and wind for now; music when Uma sends it.
 
 Also: the Mukkoti files at the root were removed at Uma's request (archived locally; still in git history).
+
+[2026-12-21] [Claude]
+Uma: trim 1 s from 9–12 s.
+- A straight 1 s cut jumps: the best matching frame pair differs 16.7/255, against a normal frame step of 8.3.
+- Instead, 9–12 s is squeezed into 2 s with a smooth speed ramp (1x → 2x → 1x, peak at the shot 2 / extension join). Audio is at 1.5x there.
+- Edit v4 (local), 18.9 s, -14.8 LUFS. Loop unchanged.

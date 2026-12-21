@@ -2,7 +2,7 @@
 
 TURN: Uma
 
-STEP: Uma reviews edit v3 (19.9 s, one continuous shot, cut before the 9.9 s glitch, her board artwork, seamless loop).
+STEP: Uma reviews edit v4 (18.9 s; 9–12 s squeezed to 2 s with a smooth speed ramp).
 
 WAITING ON: Uma (review + music).
 
