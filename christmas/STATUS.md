@@ -1,11 +1,11 @@
 # STATUS.md: whose turn it is (Christmas)
 
-TURN: Uma
+TURN: Muse
 
-STEP: Look at `christmas/assets/shot2-first-frame-v4.png` (Santa at max safe size). Approve it, or say what to move.
+STEP: Generate shot 1 (`christmas/prompts/shot1-moon-v1.md`, 9:16, 5 s, Image 1 = assets/shot1-first-frame-v1.png) and shot 2 (`christmas/prompts/shot2-drive-v1.md`, 9:16, 8 s, Image 1 = assets/shot2-first-frame-v4.png). Push them as `christmas/outputs/shot1-v1.mp4` and `christmas/outputs/shot2-v1.mp4`.
 
-WAITING ON: Uma.
+WAITING ON: Muse (Uma runs it).
 
-NEXT: Claude writes the Muse prompts: shot 2 (the drive, this frame as Image 1) and shot 1 (moon crossing, silhouette).
+NEXT: Claude reviews both clips frame by frame, then the join, "Merry Christmas" text and the Mahika end card in post.
 
 LAST UPDATED: 2026-12-21, by Claude

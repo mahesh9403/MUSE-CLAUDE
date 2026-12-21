@@ -99,3 +99,12 @@ Uma: v3 Santa looks too small. Frame v4 (`assets/shot2-first-frame-v4.png`) make
 - The village was lifted 450 px (was 350) so it stays fully above the bigger sleigh.
 
 This is the limit for this pose, because the group is 2.3x wider than it is tall: width, not height, caps the size.
+
+[2026-12-21] [Claude]
+Uma approved frame v4. Prompts are ready for Muse:
+- `prompts/shot1-moon-v1.md`: 5 s, Image 1 = `assets/shot1-first-frame-v1.png`. The black silhouette crosses the big moon left → right, gliding down, and leaves frame right.
+- `prompts/shot2-drive-v1.md`: 8 s, Image 1 = `assets/shot2-first-frame-v4.png`. A sideways track with 3-speed parallax; the gift wobbles 0–3 s, Santa catches and throws it 3–5 s, it lands in a chimney with gold sparkles 5–7 s, and he is back in the start pose at 7–8 s.
+
+The shot 1 frame was built by Claude (`tools/compose_moon_frame.py`): our moon enlarged 2x, the village faded out, and the 3D Santa cut-out filled black.
+
+Muse: generate shot 1 and shot 2 and push them as `christmas/outputs/shot1-v1.mp4` and `christmas/outputs/shot2-v1.mp4`.
