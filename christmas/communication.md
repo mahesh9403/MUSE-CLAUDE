@@ -307,3 +307,12 @@ Uma felt the v4 ramp (speed up, then slow down at 9–11 s). They chose to sprea
 - Edit v5 (local): 6–12 s of v3 plays in 5 s at a steady 1.22x, eased in and out over 0.5 s at each end. Audio is at 1.2x there.
 - 18.9 s total.
 - The squeeze ends before the billboard is fully on screen, so the board's readable moment is at normal speed.
+
+[2026-12-22] [Claude]
+Uma prefers v3 (no speed changes) and asked for a closing billboard that asks viewers to comment and share, all in English, inspired by the end card.
+
+Edit v6 (local), 24.4 s:
+- v3 (to 19.6 s) → 8-frame dissolve → shot3-v2-extend-2k 0–5.2 s, reusing Muse's earlier take, which has a blank board.
+- The second board carries a CTA in end-card style: the Mahika logo, "Share with your friends & family", "spread the Christmas joy", and Comment and Share buttons. It is tracked the same way (face 734x364, residual 0.5 px mean).
+- Then the loop dissolve back to shot 2's frame 0.
+- Known: the v2 clip has no village behind the second board, so the village disappears at the join and reappears at the loop.

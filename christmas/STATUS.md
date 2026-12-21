@@ -2,7 +2,7 @@
 
 TURN: Uma
 
-STEP: Uma reviews edit v5 (18.9 s; 6–12 s at a gentle 1.22x instead of the v4 ramp).
+STEP: Uma reviews edit v6 (24.4 s: v3 plus a second, comment-and-share billboard).
 
 WAITING ON: Uma (review + music).
 
