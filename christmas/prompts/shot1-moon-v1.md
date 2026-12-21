@@ -8,16 +8,16 @@
 ## Prompt
 
 ```text
-Image 1 is the first frame. One continuous shot, no cuts, 5 seconds, real time. A Christmas night in a 3D animated film. The camera does not move.
+Image 1 is the first frame. One continuous shot, no cuts, 5 seconds, real time. A Christmas night in a 3D animated film; do not render it as live action or photoreal. The camera does not move; the whole moon stays in frame.
 
-Keep everything exactly as in Image 1: the same huge glowing full moon, the same navy night sky with stars, and Santa Claus in his sleigh with the pile of gifts, pulled by two reindeer with antlers, all as one solid black silhouette. They stay pure black silhouettes for the whole shot: no face, no colour and no detail ever appears on them.
+Keep exactly as in Image 1: the huge full moon, the navy starry sky, and Santa in his sleigh with the gifts, pulled by two antlered reindeer, all one solid black silhouette. They stay pure black the whole time: no face, no colour, no detail ever appears on them. The only light is the moon.
 
-0-4s: the sleigh and the reindeer fly smoothly from left to right across the face of the moon. The reindeer gallop in the air with their legs stretching and folding, the reins stay tight, and the sleigh follows. They glide slightly downward as they go, as if heading down towards a village below.
-4-5s: they leave the frame on the right side, a little lower than they entered. Only the moon and the starry sky remain.
+0-4s: the sleigh and reindeer fly smoothly from left to right across the moon, the reindeer galloping in the air, the reins tight, gliding slightly downward as if heading to a village below.
+4-5s: they leave the frame on the right, a little lower than they entered. Only the moon and the stars remain.
 
-Snowflakes fall gently in front of the moon the whole time. The moon stays the same size and in the same place. No text, no letters, no logo. No slow motion.
+Snowflakes fall gently in front of the moon the whole time. No text, no letters, no logo. No slow motion.
 
-Audio: sleigh bells jingling, coming closer and then passing, a soft whoosh as the sleigh passes, gentle wind. No music, no voices.
+Audio: sleigh bells coming closer and passing, a soft whoosh as the sleigh passes, gentle wind. No music, no voices.
 ```
 
 ## What Claude will check

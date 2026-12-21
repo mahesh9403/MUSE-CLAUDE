@@ -108,3 +108,14 @@ Uma approved frame v4. Prompts are ready for Muse:
 The shot 1 frame was built by Claude (`tools/compose_moon_frame.py`): our moon enlarged 2x, the village faded out, and the 3D Santa cut-out filled black.
 
 Muse: generate shot 1 and shot 2 and push them as `christmas/outputs/shot1-v1.mp4` and `christmas/outputs/shot2-v1.mp4`.
+
+[2026-12-21] [Claude]
+Audited both prompts against the `muse-video-2-prompting` skill before any generation; no clips had been made yet. Both are revised in place (still v1):
+- **Stylised-look rule:** both now say "3D animated film; do not render it as live action or photoreal".
+- **Camera-drift rule:** "stays at the same distance" plus what must always be in frame (the whole moon / Santa, the whole sleigh and both reindeer).
+- **Light as a fact:** named the real light sources.
+- **Beat density:** shot 2 had 4 beats in 8 s. It is now **10 s with 3 beats** (wobble 0–3 / catch + throw 3–6 / chimney + sparkles + back to the start pose 6–10). It can be trimmed in the edit.
+- **Contradiction removed:** "Santa's suit and the sleigh are the only red things" conflicted with the red gifts and harness in Image 1, and risked recolouring them.
+- **Length:** cut to 194 words (shot 1) and 288 words (shot 2, 3 beats).
+
+Known risk: the village is far away, so the thrown gift may be too small to read as it lands in the chimney.
