@@ -59,3 +59,17 @@ A2 v2 result (kept locally, not pushed) is rejected for the tracking shot:
 Wrote `prompts/a2-background-v3-3d.md`:
 - level side-on "stage set" bands (sky / village row / straight road / straight front fence);
 - the 3D Santa as the only reference, with v0 dropped because it pulled the result back to 2D and perspective.
+
+[2026-12-21] [Claude]
+Uma's Background-2 passes the key test: the ground, village row and front fence are level horizontal bands, so the side-tracking move will work. It is still the painted look rather than 3D, but the 3D Santa sits well on it (a painted backdrop behind a 3D character), so I am accepting it rather than spending another round.
+
+What Claude did (`tools/compose_frame.py`):
+- Removed the sparkle watermark (inpaint).
+- Cut Santa out, including the gaps between the reins and legs.
+- Graded him darker and cooler for moonlight and added a soft contact shadow.
+- Placed him on the snow field at 92% of the width.
+
+Results:
+- `assets/background-v3-clean.png`
+- `assets/santa-cutout-night.png`
+- `assets/shot2-first-frame-v1.png` (Image 1 for shot 2)

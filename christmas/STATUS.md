@@ -2,10 +2,10 @@
 
 TURN: Uma
 
-STEP: Generate A2 v3 from `christmas/prompts/a2-background-v3-3d.md` (Image 1 = assets/santa-asset-v2-3d.png only). Push the best one as `christmas/assets/background-v3-3d.png`.
+STEP: Look at `christmas/assets/shot2-first-frame-v1.png` (3D Santa on Background-2). Approve it, or say what to move (size, height, position).
 
-WAITING ON: Uma (image generation).
+WAITING ON: Uma.
 
-NEXT: Claude checks it, cuts out the 3D Santa, makes the shot 2 first frame and the shot 1 silhouette, then writes both Muse prompts.
+NEXT: Claude writes the Muse prompts: shot 2 (the drive, this frame as Image 1) and shot 1 (moon crossing, silhouette).
 
 LAST UPDATED: 2026-12-21, by Claude
