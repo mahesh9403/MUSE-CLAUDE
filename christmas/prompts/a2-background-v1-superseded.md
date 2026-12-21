@@ -1,4 +1,4 @@
-# A2: background plate, no Santa (image edit, v1)
+# A2 v1 (storybook look): SUPERSEDED by a2-background-v2-3d.md (Uma chose the 3D Santa)
 
 **What it's for:** the world Santa drives through.
 - Claude places A1 on it to make the first frame of shot 2.

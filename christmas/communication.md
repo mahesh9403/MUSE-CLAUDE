@@ -38,3 +38,14 @@ The full-scene prompt is marked superseded.
 A1 v1 (`assets/santa-asset-v1.png`, 2D storybook) passes every check: side view, two reindeer, the gift tipping, a clean white background and no watermark.
 
 Uma wants it more realistic or 3D. Wrote `prompts/a1-santa-asset-v2-3d.md`, with version A (3D animated film, recommended) and version B (photographic). Whichever look wins, A2 (the background) must be made in the same look.
+
+[2026-12-21] [Claude]
+Uma generated A1 v2 in both looks and chose the **3D animated-film** Santa (`assets/santa-asset-v2-3d.png`).
+
+Review:
+- Same pose and side view as v1, with the top gift tilted over the back.
+- Two reindeer with clean legs and the harness and bells clear.
+- Hands on the reins, a clean white background, and no watermark in any corner.
+- Passes.
+
+The background must now match the 3D look, so I wrote `prompts/a2-background-v2-3d.md` (Image 1 for style, v0 for layout, no Santa in it). The storybook A2 v1 is superseded.
