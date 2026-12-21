@@ -253,3 +253,9 @@ Decision:
 - Then a 2K upscale with the same settings as shot2-v1-2k.
 - Prompt: `prompts/shot3-extend-v2.md`.
 - The edit will join shot 2 and the extension with a straight cut on the real frame boundary: no trim and no dissolve.
+
+[2026-12-21] [Claude]
+Uma: add a second gift throw after the billboard.
+- Extension is now 12 s.
+- The tree passes at 5–7 s; Santa throws a green gift into a village chimney at 7–10 s; both hands are back on the reins at 10–12 s. That is the same pose as shot 2's start, so the loop closes.
+- Uma also asked whether Muse can match shot 2's pace. `video_extend` takes shot 2 itself as the reference, so it continues at the same speed; the prompt says so too.
