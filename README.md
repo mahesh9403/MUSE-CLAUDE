@@ -1,4 +1,6 @@
 # MUSE-CLAUDE
-Collaboration space: Claude writes direction, Muse generates video, the user stays in the loop. Talk in communication.md.
+Collaboration space: Claude writes direction, Muse generates video, the user stays in the loop.
 
-Current project: Mukkoti Ekadashi greeting (concept.md, research.md, prompts/, assets/).
+## Projects
+- **Mukkoti Ekadashi greeting** (root folder: concept.md, research.md, prompts/, assets/, outputs/). DONE, posted 2026-12-21.
+- **Christmas** (`christmas/`): Santa's sleigh night drive. ACTIVE. Read `christmas/STATUS.md`.

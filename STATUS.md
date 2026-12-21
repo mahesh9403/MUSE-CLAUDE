@@ -1,11 +1,11 @@
-# STATUS.md: whose turn it is
+# STATUS.md: whose turn it is (Mukkoti Ekadashi)
 
-TURN: Uma
+TURN: none. Project DONE.
 
-STEP: Watch outputs/9x16-part2-v2.mp4. Approve PART 2 v2 (Claude recommends it: no arch, closer to the photo), or say what to change.
+STEP: Final reel joined and posted 2026-12-21.
 
-WAITING ON: Uma.
+WAITING ON: nothing.
 
-NEXT: Join PART 1 v4 + PART 2 v2 with about a 1 s dissolve on the white mist and matched loudness; then the Telugu greeting and the Mahika end card in post. 16:9 stays on HOLD.
+NEXT: nothing. 16:9 stays on HOLD. The active project is `christmas/` (read `christmas/STATUS.md`).
 
-LAST UPDATED: 2026-12-20, by Claude
+LAST UPDATED: 2026-12-21, by Claude
