@@ -33,3 +33,8 @@ New order:
 3. Claude cuts A1 out, makes the shot 1 silhouette from it, and places A1 on A2 for the shot 2 first frame.
 
 The full-scene prompt is marked superseded.
+
+[2026-12-21] [Claude]
+A1 v1 (`assets/santa-asset-v1.png`, 2D storybook) passes every check: side view, two reindeer, the gift tipping, a clean white background and no watermark.
+
+Uma wants it more realistic or 3D. Wrote `prompts/a1-santa-asset-v2-3d.md`, with version A (3D animated film, recommended) and version B (photographic). Whichever look wins, A2 (the background) must be made in the same look.

@@ -2,10 +2,10 @@
 
 TURN: Uma
 
-STEP: Generate A1 (`christmas/prompts/a1-santa-asset-v1.md`) and A2 (`christmas/prompts/a2-background-v1.md`), both as edits of `assets/santa-scene-v0.png`. Push them as `christmas/assets/santa-asset-v1.png` and `christmas/assets/background-v1.png`.
+STEP: Generate A1 v2 from `christmas/prompts/a1-santa-asset-v2-3d.md` (version A 3D and/or version B realistic) with `assets/santa-asset-v1.png` as Image 1. Push as `christmas/assets/santa-asset-v2-3d.png` / `santa-asset-v2-real.png` and pick a look.
 
 WAITING ON: Uma (image generation).
 
-NEXT: Claude checks both, cuts A1 out, makes the silhouette and the shot 2 first frame, then writes the Muse prompts.
+NEXT: Claude checks it, then rewrites A2 (the background) in the chosen look.
 
 LAST UPDATED: 2026-12-21, by Claude
