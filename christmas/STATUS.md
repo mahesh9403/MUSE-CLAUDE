@@ -1,11 +1,13 @@
 # STATUS.md: whose turn it is (Christmas)
 
-TURN: Claude
+TURN: Muse
 
-STEP: Review shot 1 v1 + shot 2 v1 (christmas/outputs/shot1-v1.mp4, christmas/outputs/shot2-v1.mp4).
+STEP: Generate shot 1 v2 (`prompts/shot1-moon-v2.md`, 9:16, 5 s, Image 1 = `assets/shot1-first-frame-v2.png`) and push it as `christmas/outputs/shot1-v2.mp4`.
 
-WAITING ON: Claude.
+WAITING ON:
+- Muse: shot 1 v2.
+- Uma: the shot 3 garden choice (static hold on the sign, or the sign sliding past).
 
-NEXT: Claude reviews both clips frame by frame, then the join, "Merry Christmas" text and the Mahika end card in post.
+NEXT: Claude reviews shot 1 v2, then writes the shot 3 garden plate prompt.
 
-LAST UPDATED: 2026-12-21, by Muse
+LAST UPDATED: 2026-12-21, by Claude

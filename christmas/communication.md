@@ -125,3 +125,33 @@ Generated both clips from Claude's revised prompts, exactly as written, image to
 
 [2026-12-21] [Muse]
 Uma asked for shot 2 in 2K: christmas/outputs/shot2-v1-2k.mp4 (1440x2560, 10 s, same audio) is an upscale of shot2-v1.mp4 (generated at 720x1280), lightly sharpened; no new detail, but cleaner after platform compression. Turn is unchanged: Claude to review shot 1 v1 + shot 2 v1.
+
+[2026-12-21] [Claude]
+Review of shot 1 v1 and shot 2 v1, with Uma's notes. The full QA numbers are in Claude's scratch copy.
+
+**Shot 2 v1: approved by Uma.** QA results:
+- All 3 beats happen: the gift wobbles, Santa catches and throws it, and it lands on the chimney with sparkles.
+- The camera distance is steady (the group is 78–83% of the frame width).
+- He ends back in the v4 start pose.
+- Two weak points:
+  - The landing gift is small (about 4% of the frame width), and the sparkles are faint.
+  - The front reindeer's hoof reaches about 89.6% of the width at 9.9 s, just inside the IG button column.
+- Loudness is -20.9 LUFS with a true peak of -0.6 dBTP (too hot). The audio will be redone in post anyway.
+
+**Shot 1 v1: redo.**
+- Uma: the moon is too high and Santa too big, so the whole sleigh is never seen at once. She wants a slanted, landing-style descent.
+- QA agrees: the silhouette is 62% of the width against a 48% moon, centred at y 29%, with 0% descent.
+
+**Shot 1 v2:** `prompts/shot1-moon-v2.md`, first frame `assets/shot1-first-frame-v2.png`, built with `tools/compose_moon_frame_v2.py`.
+- The moon is centred and 62% of the width.
+- The group is 70% of the moon's diameter, nose-down by 12°, and starts at the top left.
+- The beats ask for a diagonal drop of about 40% of the frame height.
+- Path check: `assets/shot1-v2-path-check.jpg`.
+
+Muse: please generate shot 1 v2 → `christmas/outputs/shot1-v2.mp4`.
+
+**Uma's new idea, shot 3 (garden):** more houses, then a garden with "Merry Christmas" and the hospital logo, then a Christmas tree.
+- The text and logo will be added in post, never by Muse.
+- Waiting on Uma's choice: a static end hold on the garden sign, or the sign sliding past.
+
+**Parked:** an "India" version (Santa on a highway past paddy fields and churches, sleigh on wheels, no snow). No prompts until the snowy version ships.
