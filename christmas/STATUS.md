@@ -2,7 +2,7 @@
 
 TURN: Uma
 
-STEP: Look at `christmas/assets/shot2-first-frame-v2.png` (village lifted above Santa). Approve it, or say what to move.
+STEP: Look at `christmas/assets/shot2-first-frame-v3.png` (IG-safe margins, see the -ig-safezones check image). Approve it, or say what to move.
 
 WAITING ON: Uma.
 

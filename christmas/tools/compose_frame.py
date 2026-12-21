@@ -1,5 +1,5 @@
 import sys, cv2, numpy as np
-R="./"  # folder holding Background-2.png + Santa3.png; run: python3 compose_frame.py 0.88 0.83 350
+R="./"  # folder holding Background-2.png + Santa3.png; run: python3 compose_frame.py 0.72 0.785 350 0.09  (width, runner line, sky lift, left x)
 bg=cv2.imread(R+"Background-2.png"); H,W=bg.shape[:2]
 # 1. watermark: the sparkle mark sits at about (1405,2600) in the 1530x2720 frame
 mask=np.zeros((H,W),np.uint8); cv2.circle(mask,(1405,2600),34,255,-1)
@@ -27,7 +27,7 @@ cv2.imwrite("santa-cut.png",np.dstack([np.clip(s,0,255),a*255]).astype(np.uint8)
 # 4. place + soft contact shadow
 tw=int(W*float(sys.argv[1])); sc=tw/s.shape[1]; th=int(s.shape[0]*sc)
 s=cv2.resize(s,(tw,th),interpolation=cv2.INTER_LANCZOS4); a=cv2.resize(a,(tw,th))[...,None]
-bottom=int(H*float(sys.argv[2])); X=(W-tw)//2; Y=bottom-th
+bottom=int(H*float(sys.argv[2])); X=int(W*float(sys.argv[4])) if len(sys.argv)>4 else (W-tw)//2; Y=bottom-th
 out=bg.astype(np.float32)
 sh=np.zeros((H,W),np.float32); cv2.ellipse(sh,(X+tw//2,bottom-4),(int(tw*0.45),22),0,0,360,1,-1)
 sh=cv2.GaussianBlur(sh,(0,0),18)[...,None]*0.35; out=out*(1-sh)

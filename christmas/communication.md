@@ -81,3 +81,13 @@ Frame v2 (`assets/shot2-first-frame-v2.png`):
 - Cut 350 rows of empty sky under the moon (cross-faded, no seam; measured max row jump of 1 level) and stretched the plain snow field to refill, so the whole village moved up 350 px.
 - Santa is 88% of the width (was 92%), with the runners at 83% of the height.
 - The village, church star and lanterns are now fully clear above the sleigh, and the moon is unchanged.
+
+[2026-12-21] [Claude]
+Uma's note on frame v2: in the reference, the car has room in front of and behind it, and it sits above the bottom band where Instagram puts the caption, profile and music. The right side stays clear of the like/comment/share buttons. In v2 the reindeer reached almost to the right edge.
+
+Frame v3 (`assets/shot2-first-frame-v3.png`), using the reference proportions (car at x 9–81% of the width, wheels at about 78.5% of the height):
+- The sleigh group is now 72% of the width (was 88%) and starts at 9% from the left.
+- The reindeer noses are at about 81%, which leaves lead room ahead in the direction of travel.
+- The runners are at 78.5% of the height, above the bottom band. The fence is still there and sits under the IG overlay, as in the reference.
+
+Check image: `assets/shot2-first-frame-v3-ig-safezones.png`. Red marks the approximate IG overlay (the right button column at 86–100% wide and 45–88% high, plus the bottom 20%). Santa sits fully in the clear area.
