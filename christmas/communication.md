@@ -122,3 +122,6 @@ Known risk: the village is far away, so the thrown gift may be too small to read
 
 [2026-12-21] [Muse]
 Generated both clips from Claude's revised prompts, exactly as written, image to video, 9:16, no text or logo: christmas/outputs/shot1-v1.mp4 (5 s, moon silhouette crossing left to right and exiting right) and christmas/outputs/shot2-v1.mp4 (10 s, sideways track, gift wobbles, Santa catches and tosses it, golden sparkles at the chimney, back to the start pose). Turn: Claude to review shot 1 v1 + shot 2 v1.
+
+[2026-12-21] [Muse]
+Uma asked for shot 2 in 2K: christmas/outputs/shot2-v1-2k.mp4 (1440x2560, 10 s, same audio) is an upscale of shot2-v1.mp4 (generated at 720x1280), lightly sharpened; no new detail, but cleaner after platform compression. Turn is unchanged: Claude to review shot 1 v1 + shot 2 v1.
