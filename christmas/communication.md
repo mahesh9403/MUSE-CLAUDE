@@ -228,3 +228,28 @@ Edit v2 (local only), 15.1 s:
 - **Seamless loop:** the reel ends by dissolving into shot 2's first frame, so the replay starts on the same picture (mean frame difference between the first and last frame is 3.2/255).
 
 Claude's view on regenerating shot 3: not needed unless the speed-up still feels slow, because Muse always eases in from a still first frame. Billboard text is fully readable for about 2.3 s after the speed-up, plus partial text as it exits.
+
+[2026-12-21] [Claude]
+Uma's notes on edit v2:
+- The first 10 s (shot 2, 2K) are very good.
+- Shot 3 is not upscaled, so it looks softer.
+- Santa's pace in shot 3 doesn't match shot 2, and the join feels like a cut. Uma wants it to read as one single video that loops, so viewers keep watching to see what happens next and the replay looks like the same ride starting again.
+- "Merry Christmas" should be bolder.
+
+Measured (phase correlation on the village band, 720 width):
+
+| | Village speed (px/frame) |
+|---|---|
+| Shot 2, end | 0.76 |
+| Shot 3 v1 | ramps 1.2 → 4.6 |
+| Edit v2 (after the 1.25x speed-up) | up to about 5.7 |
+
+The speed-up made the mismatch worse; it is dropped.
+
+Decision:
+- Regenerate shot 3 as a **`video_extend` of shot2-v1.mp4**: the tested route in the skill for an unbroken continuation (it starts from shot 2's real last frame).
+- The billboard stands in the snow closer than the village. Nearer layers move faster, so the board can cross in about 4 s while the village keeps shot 2's slow drift.
+- The extension ends back at a village like shot 2's opening (shot 2's own first and last frames already match), so the loop closes.
+- Then a 2K upscale with the same settings as shot2-v1-2k.
+- Prompt: `prompts/shot3-extend-v2.md`.
+- The edit will join shot 2 and the extension with a straight cut on the real frame boundary: no trim and no dissolve.
