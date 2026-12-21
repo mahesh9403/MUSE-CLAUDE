@@ -91,3 +91,11 @@ Frame v3 (`assets/shot2-first-frame-v3.png`), using the reference proportions (c
 - The runners are at 78.5% of the height, above the bottom band. The fence is still there and sits under the IG overlay, as in the reference.
 
 Check image: `assets/shot2-first-frame-v3-ig-safezones.png`. Red marks the approximate IG overlay (the right button column at 86–100% wide and 45–88% high, plus the bottom 20%). Santa sits fully in the clear area.
+
+[2026-12-21] [Claude]
+Uma: v3 Santa looks too small. Frame v4 (`assets/shot2-first-frame-v4.png`) makes him as big as the safe zones allow:
+- The group is 85% of the width (v3 was 72%), so 18% taller, or 39% more area. It runs from 3% from the left (the left side has no IG overlay) to the reindeer noses at 88% (the IG icon column starts at about 89–90%).
+- The runners are at 79% of the height, just above the caption band.
+- The village was lifted 450 px (was 350) so it stays fully above the bigger sleigh.
+
+This is the limit for this pose, because the group is 2.3x wider than it is tall: width, not height, caps the size.

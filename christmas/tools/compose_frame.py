@@ -1,5 +1,5 @@
 import sys, cv2, numpy as np
-R="./"  # folder holding Background-2.png + Santa3.png; run: python3 compose_frame.py 0.72 0.785 350 0.09  (width, runner line, sky lift, left x)
+R="./"  # folder holding Background-2.png + Santa3.png; run: python3 compose_frame.py 0.85 0.79 450 0.03  (width, runner line, sky lift, left x)
 bg=cv2.imread(R+"Background-2.png"); H,W=bg.shape[:2]
 # 1. watermark: the sparkle mark sits at about (1405,2600) in the 1530x2720 frame
 mask=np.zeros((H,W),np.uint8); cv2.circle(mask,(1405,2600),34,255,-1)
