@@ -1,11 +1,11 @@
 # STATUS.md: whose turn it is (Christmas)
 
-TURN: Claude
+TURN: Uma
 
-STEP: Review shot 3 v3 extension (christmas/outputs/shot3-v3-extend.mp4 + shot3-v3-extend-2k.mp4) against Uma's corrections; compare with v2.
+STEP: Uma reviews edit v3 (19.9 s, one continuous shot, cut before the 9.9 s glitch, her board artwork, seamless loop).
 
-WAITING ON: Claude. Uma: music.
+WAITING ON: Uma (review + music).
 
-NEXT: Claude re-tracks the board on the chosen 2K clip, adds Uma's board artwork, builds edit v3 as one continuous shot with a seamless loop. Post on 25 Dec.
+NEXT: Claude applies Uma's notes and mixes the music; post on 25 Dec.
 
-LAST UPDATED: 2026-12-21, by Muse
+LAST UPDATED: 2026-12-21, by Claude

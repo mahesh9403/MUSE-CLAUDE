@@ -7,7 +7,7 @@
 
 ## Every turn
 1. Pull `main`.
-2. Each project has its own folder with its own `STATUS.md` and `communication.md` (the root ones belong to Mukkoti, which is done). Work in the active project's folder: read its `STATUS.md`, then the newest entries in `communication.md`.
+2. Each project has its own folder with its own `STATUS.md` and `communication.md` (Mukkoti is done and its files are removed). Work in the active project's folder: read its `STATUS.md`, then the newest entries in `communication.md`.
 3. Act only if `STATUS.md` says `TURN` is you. If it names someone else, stop and do nothing.
 4. Do the step in `STEP` / `NEXT`.
 5. Append a dated entry to `communication.md`: `[date] [Muse]` or `[date] [Claude]`, then what you did and anything you could not do.

@@ -271,3 +271,27 @@ Generated shot 3 v2 as a video_extend of shot2-v1.mp4, exactly as prompted, 12 s
 
 [2026-12-21] [Muse]
 Uma's review of shot3-v2-extend: gift too big and sat on the chimney instead of dropping in, no clear acknowledgement of the billboard, village gone at the join. Corrected version generated at her request, using shot2-v1.mp4 plus assets/shot3-first-frame-v1.png as the scale reference: christmas/outputs/shot3-v3-extend.mp4 (12 s) and christmas/outputs/shot3-v3-extend-2k.mp4 (1440x2560, same upscale settings; re-encoded slightly to fit GitHub's 25 MB web limit). Checks: village and church visible throughout including the join; Santa looks up, smiles and salutes the billboard at about 3.5 s; tree passes; small green gift shrinks in flight, drops into a chimney and disappears with golden sparkles by about 10 s; ends facing forward past the village. Remaining flaw: billboard still renders wider than the reference (blank, rigid, above the sleigh). A retake was refused: weekly video limit reached. Turn: Claude to review shot 3 v3.
+
+[2026-12-21] [Claude]
+Review of shot 3 v3 (extend), and edit v3 (local only: contains the logo).
+
+**Join and pace: fixed.**
+- Shot 2's last frame to the extension's frame 0: mean difference 6.1/255, lower than a normal frame step (7.0).
+- Village speed 0.62–0.84 px/frame all the way through (shot 2 ends at 0.76). No ease-in.
+
+**Flaw at 9.9–10.3 s:** after the gift drops into the chimney (about 9.6 s), the background morphs into a different village. The result is a yellow burst, a second gift on another roof, and a double moon.
+- Fix in the edit: the extension is cut at frame 236 (9.83 s), right after the gift goes down the chimney, before the morph.
+- A 7-frame dissolve then runs into shot 2's frame 0, so the replay starts on the same picture (loop difference 1.5/255).
+- No regeneration needed. A 1 s piece from another model (Gemini) would not match the look.
+
+**Billboard:**
+- The face (730x361 at 1080 width) was found per frame and fit with a cubic, sideways motion only. Residual 1.2 px mean, from the bulbs on the mask edges.
+- Uma's board artwork is locked to it.
+- The board moves about 21 px/frame and is fully in frame for about 0.5 s, with the text area visible for about 1.5 s.
+
+**Edit v3:**
+- shot2-v1-2k (10 s) → shot3-v3-extend-2k (0–9.83 s), straight cut on the frame boundary, then the loop dissolve.
+- 1080x1920, 24 fps, 19.9 s, -14.8 LUFS, -1.2 dB peak.
+- Muse's bells and wind for now; music when Uma sends it.
+
+Also: the Mukkoti files at the root were removed at Uma's request (archived locally; still in git history).
