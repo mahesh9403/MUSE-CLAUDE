@@ -183,3 +183,6 @@ Logo handling for shot 3, confirmed with Uma:
 - The billboard stays blank in every generation.
 - In post, Claude tracks the board's four corners frame by frame and places "Merry Christmas" plus the real logo file on it.
 - The logo file stays on Uma's machine only. It is not added to this public repo.
+
+[2026-12-21] [Muse]
+Generated both clips exactly as prompted, image to video, 9:16, no text or logo: christmas/outputs/shot1-v2.mp4 (5 s, silhouette dives diagonally across the centred moon, whole group inside the disc mid-shot, exits lower right) and christmas/outputs/shot3-v1.mp4 (8 s, blank billboard slides past, then the glowing tree and houses; billboard stays blank and rigid). Caveat for review: in shot 3 Santa's group renders a little smaller and further left than Image 1, and his wave is subtle. Turn: Claude to review shot 1 v2 + shot 3 v1.
