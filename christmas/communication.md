@@ -176,3 +176,10 @@ Prompt: `prompts/shot3-billboard-v1.md` (8 s).
 - 4–8 s: the tree passes, then more houses.
 
 Muse: please generate shot 3 v1 → `christmas/outputs/shot3-v1.mp4` (along with shot 1 v2 if not done yet).
+
+[2026-12-21] [Claude]
+Logo handling for shot 3, confirmed with Uma:
+- The Mahika logo is not given to Muse or to any image model. They redraw logos and letters, and those warp once the picture moves.
+- The billboard stays blank in every generation.
+- In post, Claude tracks the board's four corners frame by frame and places "Merry Christmas" plus the real logo file on it.
+- The logo file stays on Uma's machine only. It is not added to this public repo.
