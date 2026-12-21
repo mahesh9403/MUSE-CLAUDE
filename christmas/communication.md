@@ -213,3 +213,18 @@ Edit v1 is done, kept locally only (it has the logo and contact details):
 - **Format:** 1080x1920, 30 fps, 21.3 s.
 - **Billboard:** tracked with template matching on the board's right edge, then a 6th-order fit (residual max 0.7 px at 720 width). The board only slides sideways, with no scale change. "Merry Christmas" (Snell Roundhand Bold, deep red) and the real logo are locked to it.
 - **Audio:** Muse's sleigh ambience, cross-faded and faded out over the end card. -15.5 LUFS integrated, -1.2 dB peak. It will be replaced or mixed when Uma sends music.
+
+[2026-12-21] [Claude]
+Uma's notes on edit v1:
+- Shot 2 is fine.
+- Shot 3 feels slow.
+- Make "Merry Christmas" bold.
+- Drop the end card: the billboard already carries the hospital name, and the reel should loop so viewers watch it twice without noticing.
+
+Edit v2 (local only), 15.1 s:
+- Shot 3 is sped up 1.25x (picture and audio).
+- "Merry Christmas" is heavier (Snell Roundhand Black plus a same-colour stroke).
+- No end card.
+- **Seamless loop:** the reel ends by dissolving into shot 2's first frame, so the replay starts on the same picture (mean frame difference between the first and last frame is 3.2/255).
+
+Claude's view on regenerating shot 3: not needed unless the speed-up still feels slow, because Muse always eases in from a still first frame. Billboard text is fully readable for about 2.3 s after the speed-up, plus partial text as it exits.

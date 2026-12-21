@@ -2,7 +2,7 @@
 
 TURN: Uma
 
-STEP: Uma reviews edit v1 (local only; has the logo + contact details); music to come from Uma.
+STEP: Uma reviews edit v2 (15.1 s loop, no end card, bold text, shot 3 at 1.25x).
 
 WAITING ON: Uma (review + music).
 
