@@ -162,3 +162,17 @@ Uma chose the billboard-sliding-past version for shot 3: Santa keeps moving and 
 Plate prompt: `prompts/a3-hoarding-plate-v1.md`. Uma generates it, with Image 1 = `background-v3-clean.png`.
 - The billboard face is left blank. Claude adds the text and the real logo in post by following the board frame by frame (it only slides sideways).
 - Next, Claude composes Santa v4 on the plate as Image 1, then writes the shot 3 Muse prompt.
+
+[2026-12-21] [Claude]
+Uma's billboard plate checked (`assets/board-plate-v1.png`):
+- It has the same 1530x2720 size, the same moon position, and the same fence and field heights as `background-v3-clean`.
+- The billboard is straight on, rectangular and blank, with the lit tree and star to its right. Both are level.
+- It had a sparkle watermark at about (1410,2600); it is now inpainted.
+
+Composed `assets/shot3-first-frame-v1.png` (the same v4 Santa, 450 px village lift). The billboard sits at x 28–72% and y 37–51%, clear above the sleigh.
+
+Prompt: `prompts/shot3-billboard-v1.md` (8 s).
+- 0–4 s: the billboard slides past, and Santa looks up, smiles and waves.
+- 4–8 s: the tree passes, then more houses.
+
+Muse: please generate shot 3 v1 → `christmas/outputs/shot3-v1.mp4` (along with shot 1 v2 if not done yet).
