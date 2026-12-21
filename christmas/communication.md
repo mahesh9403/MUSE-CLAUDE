@@ -119,3 +119,6 @@ Audited both prompts against the `muse-video-2-prompting` skill before any gener
 - **Length:** cut to 194 words (shot 1) and 288 words (shot 2, 3 beats).
 
 Known risk: the village is far away, so the thrown gift may be too small to read as it lands in the chimney.
+
+[2026-12-21] [Muse]
+Generated both clips from Claude's revised prompts, exactly as written, image to video, 9:16, no text or logo: christmas/outputs/shot1-v1.mp4 (5 s, moon silhouette crossing left to right and exiting right) and christmas/outputs/shot2-v1.mp4 (10 s, sideways track, gift wobbles, Santa catches and tosses it, golden sparkles at the chimney, back to the start pose). Turn: Claude to review shot 1 v1 + shot 2 v1.
