@@ -2,7 +2,7 @@
 
 TURN: Uma
 
-STEP: Uma reviews edit v4 (18.9 s; 9–12 s squeezed to 2 s with a smooth speed ramp).
+STEP: Uma reviews edit v5 (18.9 s; 6–12 s at a gentle 1.22x instead of the v4 ramp).
 
 WAITING ON: Uma (review + music).
 

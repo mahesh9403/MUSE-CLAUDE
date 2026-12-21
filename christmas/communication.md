@@ -301,3 +301,9 @@ Uma: trim 1 s from 9–12 s.
 - A straight 1 s cut jumps: the best matching frame pair differs 16.7/255, against a normal frame step of 8.3.
 - Instead, 9–12 s is squeezed into 2 s with a smooth speed ramp (1x → 2x → 1x, peak at the shot 2 / extension join). Audio is at 1.5x there.
 - Edit v4 (local), 18.9 s, -14.8 LUFS. Loop unchanged.
+
+[2026-12-22] [Claude]
+Uma felt the v4 ramp (speed up, then slow down at 9–11 s). They chose to spread it out.
+- Edit v5 (local): 6–12 s of v3 plays in 5 s at a steady 1.22x, eased in and out over 0.5 s at each end. Audio is at 1.2x there.
+- 18.9 s total.
+- The squeeze ends before the billboard is fully on screen, so the board's readable moment is at normal speed.
