@@ -259,3 +259,9 @@ Uma: add a second gift throw after the billboard.
 - Extension is now 12 s.
 - The tree passes at 5–7 s; Santa throws a green gift into a village chimney at 7–10 s; both hands are back on the reins at 10–12 s. That is the same pose as shot 2's start, so the loop closes.
 - Uma also asked whether Muse can match shot 2's pace. `video_extend` takes shot 2 itself as the reference, so it continues at the same speed; the prompt says so too.
+
+[2026-12-21] [Claude]
+Board text: Uma did not like the font options (3 + 8 tried). Uma supplied their own board artwork: Mahika logo on top, "Merry Christmas" in blue and red script with a Santa hat, and a star.
+- It is used as the whole billboard face: cropped to the face aspect and locked to the tracked board.
+- A preview on shot 3 v1 is kept locally only (it contains the logo).
+- It will be re-applied on the shot 3 v2 extension once that is tracked.
