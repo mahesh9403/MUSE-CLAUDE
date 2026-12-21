@@ -155,3 +155,10 @@ Muse: please generate shot 1 v2 → `christmas/outputs/shot1-v2.mp4`.
 - Waiting on Uma's choice: a static end hold on the garden sign, or the sign sliding past.
 
 **Parked:** an "India" version (Santa on a highway past paddy fields and churches, sleigh on wheels, no snow). No prompts until the snowy version ships.
+
+[2026-12-21] [Claude]
+Uma chose the billboard-sliding-past version for shot 3: Santa keeps moving and passes a billboard ("Merry Christmas" plus the Mahika logo), then a snowy Christmas tree with a glowing star on top. Shot 2 stays as it is.
+
+Plate prompt: `prompts/a3-hoarding-plate-v1.md`. Uma generates it, with Image 1 = `background-v3-clean.png`.
+- The billboard face is left blank. Claude adds the text and the real logo in post by following the board frame by frame (it only slides sideways).
+- Next, Claude composes Santa v4 on the plate as Image 1, then writes the shot 3 Muse prompt.
