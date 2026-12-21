@@ -73,3 +73,11 @@ Results:
 - `assets/background-v3-clean.png`
 - `assets/santa-cutout-night.png`
 - `assets/shot2-first-frame-v1.png` (Image 1 for shot 2)
+
+[2026-12-21] [Claude]
+Uma's note on frame v1: Santa covered the village. The village should sit above him, so we can see there is a village behind and, once it moves, feel him passing the houses.
+
+Frame v2 (`assets/shot2-first-frame-v2.png`):
+- Cut 350 rows of empty sky under the moon (cross-faded, no seam; measured max row jump of 1 level) and stretched the plain snow field to refill, so the whole village moved up 350 px.
+- Santa is 88% of the width (was 92%), with the runners at 83% of the height.
+- The village, church star and lanterns are now fully clear above the sleigh, and the moon is unchanged.

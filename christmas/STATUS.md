@@ -2,7 +2,7 @@
 
 TURN: Uma
 
-STEP: Look at `christmas/assets/shot2-first-frame-v1.png` (3D Santa on Background-2). Approve it, or say what to move (size, height, position).
+STEP: Look at `christmas/assets/shot2-first-frame-v2.png` (village lifted above Santa). Approve it, or say what to move.
 
 WAITING ON: Uma.
 
