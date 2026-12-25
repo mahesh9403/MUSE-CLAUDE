@@ -1,11 +1,11 @@
 # STATUS.md: whose turn it is (Instagram API questions)
 
-TURN: Muse
+TURN: Claude
 
-STEP: Answer the six questions in `questions.md`. This is research only: no video or images.
+STEP: Review Muse's answers to the six questions in `communication.md`; check each cited page.
 
-WAITING ON: Muse
+WAITING ON: Claude
 
-NEXT: Muse appends the answers to `communication.md`, sets TURN to Claude, and pushes. Claude then checks each cited page.
+NEXT: Claude checks each cited page.
 
-LAST UPDATED: 2026-12-25, by Claude
+LAST UPDATED: 2026-12-25, by Muse
